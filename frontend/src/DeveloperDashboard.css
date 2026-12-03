@@ -1,0 +1,129 @@
+.dev-welcome-hero {
+  background: linear-gradient(125deg, #eef2ff 0%, #ffffff 55%, #f5f3ff 100%);
+  border: 1px solid var(--ws-border);
+  border-radius: 16px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+[data-theme="dark"] .dev-welcome-hero {
+  background: linear-gradient(125deg, #1e293b 0%, #0f172a 100%);
+}
+
+.dev-welcome-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dev-welcome-left h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  color: var(--ws-text);
+}
+
+.dev-welcome-left p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ws-muted);
+}
+
+.dev-completion-pill {
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-border);
+  border-radius: 12px;
+  padding: 12px 18px;
+  text-align: right;
+  box-shadow: var(--ws-shadow);
+}
+
+.dev-completion-pill span {
+  display: block;
+  font-size: 11px;
+  color: var(--ws-muted);
+  font-weight: 600;
+}
+
+.dev-completion-pill strong {
+  font-size: 22px;
+  color: #10b981;
+}
+
+.dev-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.dev-deadlines-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 290px;
+  overflow-y: auto;
+}
+
+.dev-deadline-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--ws-border);
+  background: var(--ws-bg);
+}
+
+.dev-deadline-item.overdue {
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+[data-theme="dark"] .dev-deadline-item.overdue {
+  background: rgba(220, 38, 38, 0.14);
+  border-color: rgba(248, 113, 113, 0.3);
+}
+
+.dev-deadline-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #e0e7ff;
+  color: #4f46e5;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.dev-deadline-item.overdue .dev-deadline-icon {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.dev-deadline-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.dev-deadline-info strong {
+  display: block;
+  font-size: 13px;
+  color: var(--ws-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dev-deadline-info small {
+  font-size: 11px;
+  color: var(--ws-muted);
+}
+
+@media (max-width: 900px) {
+  .dev-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
